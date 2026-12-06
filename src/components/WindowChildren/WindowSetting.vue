@@ -40,6 +40,7 @@
                   <div class="tw-mt-3 tw-text-gray-400">Dawid Olko</div>
                   <div class="tw-text-xl tw-mt-2 tw-tracking-wide tw-px-6"> Fullstack / AI Developer from Rzeszów, Poland.</div>
                   <div class="tw-text-lg tw-mt-2 tw-tracking-wide tw-px-6"> BEng in Computer Science from the University of Rzeszów, MSc in progress. I build web applications end to end and tools for working with AI coding agents, and I'm a co-creator of <a class="tw-underline" href="https://skribly.pl" target="_blank" rel="noopener noreferrer">Skribly</a>.</div>
+                  <div class="about-support"><SupportLinks /></div>
                 </div>
                 <div ref="github_page" class="tw-w-full tw-h-full tw-items-center tw-flex tw-flex-col tw-justify-center" style="text-align:center" v-if="selected_tag_2 ==='Github Stats'">
                   <img src="https://github-readme-stats.vercel.app/api?username=dawidolko&show_icons=true&line_height=24" alt="" class="tw-w-140 tw-h-40">
@@ -63,12 +64,14 @@
 <script>
 import Window from '../WindowBasic/Window.vue'
 import WindowSettingIcon from './WindowSettingIcon.vue'
+import SupportLinks from './SupportLinks.vue'
 
 export default {
   name: 'WindowSettings',
   components: {
     Window,
     WindowSettingIcon,
+    SupportLinks,
   },
   data(){
     return {

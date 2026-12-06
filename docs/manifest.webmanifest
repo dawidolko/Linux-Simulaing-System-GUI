@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "Deepin Desktop Simulator",
+  "short_name": "Deepin",
+  "description": "A Deepin Linux desktop simulated in the browser with Vue.js: login screen, dock, draggable windows, terminal, file manager and demo apps.",
+  "lang": "en",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#25126c",
+  "theme_color": "#25126c",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

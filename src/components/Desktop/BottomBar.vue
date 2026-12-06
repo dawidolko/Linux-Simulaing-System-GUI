@@ -136,6 +136,10 @@
             @button_clicked="bell_clicked"
             :tagcont="display_article_num + ' Messages'" />
           <div class="tw-w-2"></div>
+          <div class="dock-support">
+            <NavSupport />
+          </div>
+          <div class="tw-w-2"></div>
           <Icon :srcc="'recycle'" mode="large" :tagcont="'Recycle Bin'" />
           <div
             class="tw-w-20 tw-h-full tw-flex tw-flex-col tw-justify-start tw-items-center tw-py-1">
@@ -197,10 +201,12 @@
 
 <script>
 import Icon from "./Icon.vue";
+import NavSupport from "./NavSupport.vue";
 export default {
   name: "BottomBar",
   components: {
     Icon,
+    NavSupport,
   },
   data() {
     return {
