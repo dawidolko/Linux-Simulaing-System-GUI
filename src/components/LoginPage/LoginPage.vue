@@ -11,7 +11,7 @@
     <div ref="content" class="tw-flex tw-flex-col tw-w-full tw-h-full">
       <div
         ref="background_image"
-        class="tw-absolute tw-w-full tw-h-full tw-flex tw-flex-row tw-justify-center tw-items-center">
+        class="tw-absolute tw-w-full tw-h-full tw-overflow-hidden tw-flex tw-flex-row tw-justify-center tw-items-center">
         <div class="tw-w-140"></div>
         <img
           src="/deepin_3.webp"

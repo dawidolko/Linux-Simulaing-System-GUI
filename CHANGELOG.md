@@ -4,6 +4,8 @@ What changed for the people who use the project. Versions follow [SemVer](https:
 
 ## Unreleased
 
+- The sign-in screen fits a phone: its background no longer makes the page scroll sideways.
+
 ## 2.1 (2026-12-07)
 
 The Linux desktop simulator becomes an installable app with support links, gets an accessibility panel and credits the original project.
