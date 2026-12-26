@@ -4,7 +4,7 @@ module.exports = {
   purge: ["./src/**/*.vue"],
   important: true,
   prefix: "tw-",
-  darkMode: false, // or 'media' or 'class'
+  darkMode: false,
   theme: {
     screens: {
       sm: "640px",

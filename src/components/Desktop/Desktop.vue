@@ -101,7 +101,6 @@
           <KeyBoardMoveIcon @mousedown.native="keyboard_move_down" />
           <KeyBoard :mode="'desktop'" @vkey_pressed="vkey_pressed" />
         </div>
-        <!-- <div v-for="item in window_list" :key="item.uuid"> {{item}} </div> -->
         <ContextMenu
           v-if="
             context_menu_show && $store.state.current_focus === 'ContextMenu'

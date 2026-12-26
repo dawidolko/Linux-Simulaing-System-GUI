@@ -2,7 +2,6 @@
   <div :class="{'tw-w-full':true, 'tw-px-3':true,'tw-select-none':true,'animate__animated':true, 'animate__slideOutRight':closed,'animate__fadeInDown':true,'animate__faster':closed,'tw-mt-3':true}" @mouseover="mouseover" @mouseleave="mouseleave" v-if="!deleted">
     <div class="tw-w-full tw-h-full tw-bg-opacity-50 tw-bg-gray-50 tw-rounded-xl tw-overflow-hidden">
       <div class="tw-w-full tw-h-8 tw-bg-opacity-40 tw-bg-gray-200 tw-flex tw-flex-row tw-items-center">
-        <!-- <img src="" alt="" class="tw-flex-none tw-px-2"> -->
         <img src="../../assets/images/icons/text2.png" alt="" class="tw-flex-none  tw-h-5 tw-w-6  tw-pl-2 tw-ml-2">
         <div class="tw-flex-none tw-text-xs tw-font-bold tw-ml-2">{{content}}</div>
         <div class="tw-flex-grow"></div>

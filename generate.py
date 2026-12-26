@@ -68,7 +68,6 @@ def mywalk(directory, append_pointer, header, copy_target):
 root = os.path.abspath('./blog')
 copy_target = os.path.abspath('public')
 
-# clean
 protect_file_list = ('favicon.ico', 'index.html', 'musics.json', 'musiccovers')
 for files in os.walk(copy_target):
     files = files[2]; break
@@ -77,7 +76,6 @@ for rm_file in files:
     if rm_file not in protect_file_list:
         os.remove(os.path.join(copy_target, rm_file))
 
-# copy
 root_struct = []
 append_pointer = root_struct
 mywalk(root, root_struct, 'desktop', copy_target)

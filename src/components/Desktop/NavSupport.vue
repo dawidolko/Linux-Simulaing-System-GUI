@@ -126,7 +126,6 @@ export default {
 </script>
 
 <style>
-/* Dock tray heart: opens the support panel upwards, like the other tray items. */
 .dock-support {
   --nsup-fg: #1f1f1f;
   --nsup-muted: #555555;

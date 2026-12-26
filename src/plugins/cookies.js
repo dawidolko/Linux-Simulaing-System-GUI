@@ -1,3 +1,5 @@
+/* Reads and writes cookies. The expiry is a number of seconds, or a number with m, h or d for minutes, hours or
+   days. */
 const cget = (key) => {
   if (typeof(key)=='string'){
     let all = document.cookie.split(';')
@@ -18,11 +20,6 @@ const cookies = function (Vue) {
   Vue.prototype.$cookies = {
     get:cget,
     set(key , value , exp , path = '/'){
-      /*
-        `exp` accepts string or number, both float and integer is ok.
-        string should be end with 'm'/'d'/'h', which means month, day, or hour.
-        if input string is a pure number without ending, which means seconds.
-      */
       if (exp == undefined) {
         document.cookie = key + '=' + this._strip(value) + ';path='+path+';'
       } else {

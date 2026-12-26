@@ -65,12 +65,6 @@ export default {
 
 <style scoped>
 .zoomined-frame{
-  /* width: 80% !important;
-  height: 80% !important;
-  -webkit-transform: scale(1.25);
-  transform: scale(1.25);
-  -webkit-transform-origin: 0 0;
-  transform-origin: 0 0; */
   width: 100%;
   height: 100%;
 }

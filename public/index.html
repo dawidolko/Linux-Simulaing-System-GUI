@@ -1,4 +1,7 @@
 <!DOCTYPE html>
+<!-- The dock takes the bottom 72px of the desktop, so the panel sits above it.
+     The support button keeps its place above the panel button.
+     .boot-screen: The login backdrop is painted here, so the first view does not wait for the bundle. -->
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -54,18 +57,15 @@
         clip-path: inset(50%);
         white-space: nowrap;
       }
-      /* The dock takes the bottom 72px of the desktop, so the panel sits above it. */
       body .a11yp {
         bottom: 84px;
       }
       body .a11yp__panel {
         max-height: calc(100vh - 160px);
       }
-      /* The support button keeps its place above the panel button. */
       body .supb--lifted {
         bottom: 144px;
       }
-      /* The login backdrop is painted here, so the first view does not wait for the bundle. */
       .boot-screen {
         display: flex;
         min-height: 100vh;
@@ -109,6 +109,5 @@
         </div>
       </div>
     </main>
-    <!-- built files will be auto injected -->
   </body>
 </html>

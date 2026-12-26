@@ -1,3 +1,6 @@
+<!-- The login screen.
+     Only the fullscreen element and its children are shown, so this has to be the root element or the
+     accessibility panel in <body> disappears. -->
 <template>
   <div
     class="tw-w-screen tw-h-screen main-background tw-select-none tw-overflow-hidden">
@@ -249,10 +252,6 @@ export default {
             name: "Desktop",
           });
 
-          /*
-            Only the fullscreen element and its children are shown, so this has to be
-            the root element or the accessibility panel in <body> disappears.
-          */
           document.documentElement.requestFullscreen().catch(() => {});
         }, 1800);
         return;
@@ -398,13 +397,11 @@ export default {
 }
 
 :-moz-placeholder {
-  /* Firefox 18- */
   text-align: center;
   color: rgba(235, 235, 235, 0.8);
 }
 
 ::-moz-placeholder {
-  /* Firefox 19+ */
   text-align: center;
   color: rgba(235, 235, 235, 0.8);
 }
@@ -416,12 +413,11 @@ export default {
 
 .ratio-container {
   width: 100%;
-  padding-top: 100%; /* 1:1 Aspect Ratio */
-  position: relative; /* If you want text inside of it */
+  padding-top: 100%;
+  position: relative;
   bottom: 125%;
 }
 
-/* If you want text inside of the container */
 .ratio-content {
   position: absolute;
   top: 0;

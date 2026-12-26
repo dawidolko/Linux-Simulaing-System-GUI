@@ -18,7 +18,6 @@ export default {
   created(){
     this.$utils.dynamic_append_link("/vendor/animate.min.css")
     this.authed = this.$store.state.authed
-    // resize
     this.$store.commit('refresh_sizes')
     this.$store.commit('refresh_scroll')
     window.onresize = () => {
@@ -43,6 +42,6 @@ export default {
 <style>
 ::-webkit-scrollbar {
   width: 0px;
-  background: transparent; /* make scrollbar transparent */
+  background: transparent;
 }
 </style>
