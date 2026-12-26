@@ -2,7 +2,9 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
-## Unreleased
+## 2.2 (2026-12-26)
+
+A sign-in screen that fits a phone, and new pictures for shared links.
 
 - The sign-in screen fits a phone: its background no longer makes the page scroll sideways.
 - Shared links have a new picture: the page itself above a band with the logo, the name and the address.
